@@ -893,6 +893,20 @@ TOKENS = {
       },
       "sourceDecimals": 18
     },
+    "E3D": {
+      "symbol": "E3D",
+      "name": "E3D.ai (Portal)",
+      "sourceAddress": "0x6488861b401F427D13B6619C77C297366bCf6386",
+      "logo": "https://e3d.ai/fut_logo_200.png",
+      "markets": {},
+      "destinations": {
+        "sol": {
+          "address": "F7fFoUkBNHWGwRu4fNgqcqFqqeEjVKuoZu5qTMTxiuyN",
+          "decimals": 8
+        }
+      },
+      "sourceDecimals": 18
+    },
     "ETH": {
       "symbol": "ETH",
       "name": "Ether (Portal)",
